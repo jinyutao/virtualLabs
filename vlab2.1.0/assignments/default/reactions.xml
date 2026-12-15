@@ -394,4 +394,25 @@
 		<SPECIES_REF id="115" coefficient="-1"/>
 	</REACTION>
 
+	<REACTION>
+		<SPECIES_REF id="104" coefficient="1"/>
+		<SPECIES_REF id="118" coefficient="1"/>
+		<SPECIES_REF id="102" coefficient="-1"/>
+		<SPECIES_REF id="1" coefficient="-2"/>
+	</REACTION>
+
+	<REACTION>
+		<SPECIES_REF id="52" coefficient="1"/>
+		<SPECIES_REF id="118" coefficient="1"/>
+		<SPECIES_REF id="101" coefficient="-1"/>
+		<SPECIES_REF id="1" coefficient="-2"/>
+	</REACTION>
+
+	<REACTION>
+		<SPECIES_REF id="90" coefficient="1"/>
+		<SPECIES_REF id="118" coefficient="1"/>
+		<SPECIES_REF id="108" coefficient="-1"/>
+		<SPECIES_REF id="1" coefficient="-2"/>
+	</REACTION>
+
 </REACTIONS>

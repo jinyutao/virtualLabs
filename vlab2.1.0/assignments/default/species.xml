@@ -433,4 +433,6 @@
 <SPECIES id="116" name="AgNO&lt;sub&gt;3&lt;/sub&gt;" enthalpy="-124.39" entropy="72.32" molecularWeight="169.87" density="4.352" state="s" />
 <SPECIES entropy="360.2" name="Sucrose" state="s" enthalpy="-2226.1" molecularWeight="342.3" density="1.587" specificHeat="0.2" id="117" />
 
+	<SPECIES id="118" name="H&lt;sub&gt;2&lt;/sub&gt;" enthalpy="0" entropy="130.68" state="g" molecularWeight="2.016" />
+
 </SPECIES_LIST>
