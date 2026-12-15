@@ -417,5 +417,14 @@
 				</SOLUTION>
         </DIRECTORY>	
 
+		<!-- ===== sample reagent: chemistry is shared (species.xml), only names live here ===== -->
+		<DIRECTORY name="Other Reagents">
+				<SOLUTION name="0.1M CuSO&lt;sub&gt;4&lt;/sub&gt;" description="0.1M copper(II) sulfate (sample reagent)" volume="1.0">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="60" amount="0.1"/>
+					<SPECIES_REF id="30" amount="0.1"/>
+				</SOLUTION>
+		</DIRECTORY>
+
 	</DIRECTORY>
 </FILESYSTEM>

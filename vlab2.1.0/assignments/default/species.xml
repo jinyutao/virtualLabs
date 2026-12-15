@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <SPECIES_LIST>
 	<SPECIES id="0" name="H&lt;sub&gt;2&lt;/sub&gt;O"
 					enthalpy="-285.83"
@@ -364,5 +364,15 @@
 				    state="s"
 				    molecularWeight="58.44"
 					density="2.165"/>
+
+	<!-- ===== shared sample reagent: Cu2+ (used by both en and zh stockrooms) ===== -->
+	<SPECIES id="60" name="Cu&lt;sup&gt;2+&lt;/sup&gt;"
+					enthalpy="64.77"
+					entropy="-99.6"
+					hue="210"
+					saturation="90"
+					value="90"
+					colorConcentration=".5"
+					molecularWeight="63.546"/>
 
 </SPECIES_LIST>

@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <VIRTUALLAB>
-	<TITLE>Default Lab Setup</TITLE>
+	<TITLE>默认实验室（中文）</TITLE>
  	<AUTHOR>Mike Karabinos</AUTHOR>
 	<DESCRIPTION>
+		虚拟实验室“默认实验室”所用的物种、反应与溶液：中文版本。
 		Contains the species, reactions, and solutions used by the Default
 		Stockroom of the Virtual Lab.
 	</DESCRIPTION>
@@ -13,7 +14,7 @@
 	  implementation, and for more information you should see the realm's 
 	  documentation. -->
 	<REALM name="default" driver="irydium.textRealm.TextRealm"
-		filesystem="default/filesystem.xml"/>
+		filesystem="default_zh/filesystem.xml"/>
 	
 	<!-- For now, only one knowledgebase can be present.  The only required
 	  field is the driver property, which should refer to a valid Knowlegdebase
@@ -29,7 +30,7 @@
 	  tag allows you to arbitrarilly mount realm paths into the stockroom
 	  view. -->
 	<STOCKROOM>
-		<MOUNT realm="default" path="/stockroom">Irydium Solutions</MOUNT>
+		<MOUNT realm="default" path="/stockroom">试剂储藏室</MOUNT>
 	</STOCKROOM>
 	
 	<!-- Loads the specified viewers.  The Driver property is required of each
@@ -46,23 +47,24 @@
 		<VIEWER name="Species Viewer"
 			driver="irydium.vlab.viewer.SpeciesViewer"
 			aqEnabled="true" sEnabled="true" gEnabled="true" 
+			spectroEnabled="true"
+			spectroHWEnabled="false"
 			unitsToggleEnabled="true"/>
-			<!-- Specify whether the user is able to change
-			  the units displayed in the concentration viewer
-                          by clicking on the table header. 
-			  Use parameter : unitsToggleEnabled="true" -->
-			<!-- Specify different units for the concentration
-			  viewer when displaying aqueous species by adding parameter : 
-			  aqUnits="grams" or aqUnits="moles" 
-			  (default is molarity). 
-			  Solids will still be displayed in grams and gases
-			  in atms. -->
 		<VIEWER name="Thermometer"
 			driver="irydium.vlab.viewer.Thermometer"
             showsolidtemp="false" />
 		<VIEWER name="PH Meter"
-			driver="irydium.vlab.viewer.PhViewer"/>
+			driver="irydium.vlab.viewer.PhViewer"
+			phEnabled="true"/>
 	</SOLUTION_VIEWERS>
+	
+	<!-- Specifies properties of workbench tools. The name property is 
+	required for each tool. It must be provided. -->
+	
+	<WORKBENCH_TOOLS>
+		<TOOL name="Burner"
+			displayEnergy="true" />
+	</WORKBENCH_TOOLS>
 	
 	<!-- Specifies the available transfer models for use by the transfer bar.
 	  Each model should provide a valid driver to load as well as a String 

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 
 <FILESYSTEM>
 	<DIRECTORY name="stockroom">
@@ -9,7 +9,7 @@
 
 				</SOLUTION>
 
-		<DIRECTORY name="股票解决方案">
+		<DIRECTORY name="储备溶液">
 				<SOLUTION name="19M NaOH" description="19M 氢氧化钠" volume="2.0" vessel="2500mlBottle">
 					<SPECIES_REF id="0"/>
 					<SPECIES_REF id="8" amount="38"/>
@@ -423,6 +423,15 @@
 				</SOLUTION>
         </DIRECTORY>	
 					
+
+		<!-- ===== 追加试剂示例（可整段删掉）: 其他试剂 / 硫酸铜 ===== -->
+		<DIRECTORY name="其他试剂">
+				<SOLUTION name="0.1M CuSO&lt;sub&gt;4&lt;/sub&gt;" description="0.1M 硫酸铜（示例试剂）" volume="1.0">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="60" amount="0.1"/>
+					<SPECIES_REF id="30" amount="0.1"/>
+				</SOLUTION>
+		</DIRECTORY>
 
 	</DIRECTORY>
 </FILESYSTEM>
