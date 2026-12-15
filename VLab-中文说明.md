@@ -13,7 +13,7 @@
 | **怎么加其他试剂** | 储藏室是纯文本 XML：`species.xml`（物质）+ `reactions.xml`（反应）+ `filesystem.xml`（货架上摆哪瓶）。界面里没有"新建物质"按钮。已加好 0.1M 硫酸铜示例 |
 | **能改字号吗** | 能，但程序里没有设置项——字号（11/10 点）写死在 jar 里。已生成 15 点副本 `vlab-bigfont.jar`（双击 `启动-中文-大字体.bat`），想换字号用第 4 节的脚本 |
 | **中英能共用数据吗** | 能。现已改成：`species.xml / reactions.xml / spectra.xml` 中英共用，只有 `filesystem.xml` 分中英两份 |
-| **其他作业包里的试剂呢** | 已把英文作业包里 57 个新物种 + 35 条反应并入基础库（`default\`），"其他试剂 / Other Reagents" 下现有 **50 瓶** 可用的新试剂，详见第 8 节 |
+| **其他作业包里的试剂呢** | 已把英文作业包里 57 个新物种 + 35 条反应并入基础库（`default\`）；现在分在「盐-固体」25 瓶、「盐-溶液」12 瓶、「单质」6 瓶、「其他试剂」8 瓶，详见第 8 节 |
 
 ---
 
@@ -272,7 +272,7 @@ java -jar vlab.jar -l zh -p assignments/mylab/lab_zh.xml
 
 - **`default\species.xml`**：追加 **57 个**新物种，id **61–117**
 - **`default\reactions.xml`**：追加 **35 条**反应（溶解、沉淀、金属置换、卤素置换、KMnO₄ 氧化还原、KHP 电离、NaOH 溶解、Co 配位、Ag₃AsO₄ 沉淀等）
-- **`default\filesystem.xml` / `default_zh\filesystem.xml`**：在「Other Reagents / 其他试剂」里各加 **49** 个新瓶子（原有 1 个 0.1M CuSO₄ 示例，现共 **50** 瓶）
+- **`default\filesystem.xml` / `default_zh\filesystem.xml`**：在货架里各加 **49** 个新瓶子（含原有 1 个 0.1M CuSO₄ 示例）。后来重新分组为：盐-固体 25、盐-溶液 12、单质 6、其他试剂 8
 - 完整清单见根目录 `vlab-extend-report.txt`
 
 来源包：`solubility\sol`、`solubility\sol2`、`solubility\cuclsolu`、`stoichiometry\kmno4col_es`、`acidbase\titration`、`molarity\molarsoln`、`molarity\alcohol`、`redox\redox`、`dandsh`、`quant\arsgrav`、`equilibrium\cobalt`、`thermochemistry\freeze`、`thermochemistry\heatrxn`（只取物种）、`stoichiometry\hslimit1`、`molarity\cola_es`
@@ -303,3 +303,16 @@ java -jar vlab.jar -l zh -p assignments/mylab/lab_zh.xml
   `Zn + 2H⁺ → Zn²⁺ + H₂`、`Mg + 2H⁺ → Mg²⁺ + H₂`、`Fe + 2H⁺ → Fe²⁺ + H₂`
 - 现在 Zn / Mg / Fe 倒入稀酸（HCl、H₂SO₄ 等）会溶解并放出 H₂（在 Species Viewer 里能看到 H₂）。H₂ 是气态物种（atm），不是溶液里的离子。
 - **Al 和 Pb 没加**：Al³⁺ 在源数据里 S°=-3674（明显是错的，正常约 -321.7），Fe 金属的 S°=0、Al 金属的 S°=0（应该是 27.3 / 28.3），AlOH₃ 的 ΔHf 也偏低；按现状给 Al 加反应会算成 ΔG>0、照样不反应。Pb 对 H⁺ 本来就轻微放氢（E°≈-0.13V），加了也不会明显反应。要补 Al 得先修 Al³⁺/Al 的热力学数据。
+
+**分组更新（单质）**
+
+- 新增一级分组 **「单质」**（英文包对应 `Elements`），从「其他试剂 / Other Reagents」里把 6 种金属单质移了过去：**Cu、Mg、Zn、Pb、Fe、Al**（各 1 mol，SolidBottle）。
+- 移动后：「其他试剂」剩 **44 瓶**，「单质」6 瓶；两个语言的 `filesystem.xml` 已同步（`default\filesystem.xml` 用 `Elements`）。
+- 氯水、溴水、碘水是**溶液**，不算单质，仍留在「其他试剂」里。
+
+**分组更新（盐）**
+
+- 「固体」组改名为 **「盐-固体」**（英文 `Salt-solids`），并在其后新建 **「盐-溶液」**（英文 `Salt-solutions`）。
+- 从「其他试剂」移出：**24 种盐类固体** → 盐-固体（连同原有的 NaCl，共 **25**）；**12 种盐溶液** → 盐-溶液（含 0.1M CuSO₄ 示例、0.5M KHP，以及 Cu/Mg/Zn/Pb/Ag 的硝酸盐、NaBr/NaCl/NaI、CoCl₂、Na₃AsO₄ 溶液）。
+- 「其他试剂」剩 **8 瓶**：Al(OH)₃、NaOH、蔗糖、氯水、溴水、碘水、乙二醇、乙醇（氢氧化物、有机物、单质溶液不算盐）。
+- 两个语言的 `filesystem.xml` 已同步；物种/反应未改动。

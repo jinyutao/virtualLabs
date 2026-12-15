@@ -417,21 +417,11 @@
 
 		</DIRECTORY>
 
-		<DIRECTORY name ="固体">
+		<DIRECTORY name ="盐-固体">
 			    <SOLUTION name = "NaCl" description="氯化钠" volume="0.0" vessel="SolidBottle">
 				    <SPECIES_REF id="59" amount="3.0"/>
 				</SOLUTION>
-        </DIRECTORY>	
-					
-
-		<!-- ===== 追加试剂示例（可整段删掉）: 其他试剂 / 硫酸铜 ===== -->
-		<DIRECTORY name="其他试剂">
-				<SOLUTION name="0.1M CuSO&lt;sub&gt;4&lt;/sub&gt;" description="0.1M 硫酸铜（示例试剂）" volume="1.0">
-					<SPECIES_REF id="0"/>
-					<SPECIES_REF id="60" amount="0.1"/>
-					<SPECIES_REF id="30" amount="0.1"/>
-				</SOLUTION>
-						<SOLUTION name="KCl" description="氯化钾" volume="0.0" vessel="SolidBottle">
+        				<SOLUTION name="KCl" description="氯化钾" volume="0.0" vessel="SolidBottle">
 					<SPECIES_REF id="61" amount="1.0"/>
 				</SOLUTION>
 				<SOLUTION name="KNO&lt;sub&gt;3&lt;/sub&gt;" description="硝酸钾" volume="0.0" vessel="SolidBottle">
@@ -460,9 +450,6 @@
 				</SOLUTION>
 				<SOLUTION name="PbCl&lt;sub&gt;2&lt;/sub&gt;" description="氯化铅(II)" volume="0.0" vessel="SolidBottle">
 					<SPECIES_REF id="75" amount="1.0"/>
-				</SOLUTION>
-				<SOLUTION name="AlOH&lt;sub&gt;3&lt;/sub&gt;" description="氢氧化铝" volume="0.0" vessel="SolidBottle">
-					<SPECIES_REF id="76" amount="1.0"/>
 				</SOLUTION>
 				<SOLUTION name="Ag&lt;sub&gt;2&lt;/sub&gt;CO&lt;sub&gt;3&lt;/sub&gt;" description="碳酸银" volume="0.0" vessel="SolidBottle">
 					<SPECIES_REF id="78" amount="1.0"/>
@@ -500,57 +487,24 @@
 				<SOLUTION name="Na&lt;sub&gt;2&lt;/sub&gt;SO&lt;sub&gt;4&lt;/sub&gt; 10H&lt;sub&gt;2&lt;/sub&gt;O" description="十水硫酸钠" volume="0.0" vessel="SolidBottle">
 					<SPECIES_REF id="98" amount="1.0"/>
 				</SOLUTION>
-				<SOLUTION name="NaOH" description="氢氧化钠" volume="0.0" vessel="SolidBottle">
-					<SPECIES_REF id="115" amount="1.0"/>
-				</SOLUTION>
 				<SOLUTION name="AgNO&lt;sub&gt;3&lt;/sub&gt;" description="硝酸银" volume="0.0" vessel="SolidBottle">
 					<SPECIES_REF id="116" amount="1.0"/>
 				</SOLUTION>
 				<SOLUTION name="Ag&lt;sub&gt;3&lt;/sub&gt;AsO&lt;sub&gt;4&lt;/sub&gt;" description="砷酸银" volume="0.0" vessel="SolidBottle">
 					<SPECIES_REF id="112" amount="1.0"/>
 				</SOLUTION>
-				<SOLUTION name="Sucrose" description="蔗糖" volume="0.0" vessel="SolidBottle">
-					<SPECIES_REF id="117" amount="1.0"/>
-				</SOLUTION>
-				<SOLUTION name="Cu" description="铜" volume="0.0" vessel="SolidBottle">
-					<SPECIES_REF id="100" amount="1.0"/>
-				</SOLUTION>
-				<SOLUTION name="Mg" description="镁" volume="0.0" vessel="SolidBottle">
-					<SPECIES_REF id="101" amount="1.0"/>
-				</SOLUTION>
-				<SOLUTION name="Zn" description="锌" volume="0.0" vessel="SolidBottle">
-					<SPECIES_REF id="102" amount="1.0"/>
-				</SOLUTION>
-				<SOLUTION name="Pb" description="铅" volume="0.0" vessel="SolidBottle">
-					<SPECIES_REF id="103" amount="1.0"/>
-				</SOLUTION>
-				<SOLUTION name="Fe" description="铁" volume="0.0" vessel="SolidBottle">
-					<SPECIES_REF id="108" amount="1.0"/>
-				</SOLUTION>
-				<SOLUTION name="Al" description="铝" volume="0.0" vessel="SolidBottle">
-					<SPECIES_REF id="109" amount="1.0"/>
+</DIRECTORY>
+
+		<!-- ===== 盐-溶液 ===== -->
+		<DIRECTORY name="盐-溶液">
+				<SOLUTION name="0.1M CuSO&lt;sub&gt;4&lt;/sub&gt;" description="0.1M 硫酸铜（示例试剂）" volume="1.0">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="60" amount="0.1"/>
+					<SPECIES_REF id="30" amount="0.1"/>
 				</SOLUTION>
 				<SOLUTION name="0.5M KHP" description="0.5M 邻苯二甲酸氢钾" volume="0.1">
 					<SPECIES_REF id="0"/>
 					<SPECIES_REF id="93" amount="0.05"/>
-				</SOLUTION>
-				<SOLUTION name="Cl&lt;sub&gt;2&lt;/sub&gt; 水" description="氯水" volume="0.1">
-					<SPECIES_REF id="0"/>
-					<SPECIES_REF id="105" amount="0.0012"/>
-				</SOLUTION>
-				<SOLUTION name="Br&lt;sub&gt;2&lt;/sub&gt; 水" description="溴水" volume="0.1">
-					<SPECIES_REF id="0"/>
-					<SPECIES_REF id="106" amount="0.00019"/>
-				</SOLUTION>
-				<SOLUTION name="I&lt;sub&gt;2&lt;/sub&gt; 水" description="碘水" volume="0.1">
-					<SPECIES_REF id="0"/>
-					<SPECIES_REF id="107" amount="0.002"/>
-				</SOLUTION>
-				<SOLUTION name="乙二醇" description="乙二醇" volume="0.1">
-					<SPECIES_REF id="110" amount="1.786"/>
-				</SOLUTION>
-				<SOLUTION name="乙醇" description="乙醇" volume="0.1">
-					<SPECIES_REF id="99" amount="1.804"/>
 				</SOLUTION>
 				<SOLUTION name="0.10M Cu(NO&lt;sub&gt;3&lt;/sub&gt;)&lt;sub&gt;2&lt;/sub&gt;" description="0.1M 硝酸铜(II)" volume="0.05">
 					<SPECIES_REF id="0"/>
@@ -601,6 +555,61 @@
 					<SPECIES_REF id="0"/>
 					<SPECIES_REF id="111" amount="0.001"/>
 					<SPECIES_REF id="8" amount="0.003"/>
+				</SOLUTION>
+		</DIRECTORY>
+	
+					
+
+		<!-- ===== 单质 ===== -->
+		<DIRECTORY name="单质">
+				<SOLUTION name="Cu" description="铜" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="100" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Mg" description="镁" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="101" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Zn" description="锌" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="102" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Pb" description="铅" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="103" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Fe" description="铁" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="108" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Al" description="铝" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="109" amount="1.0"/>
+				</SOLUTION>
+		</DIRECTORY>
+
+		<!-- ===== 追加试剂示例（可整段删掉）: 其他试剂 / 硫酸铜 ===== -->
+		<DIRECTORY name="其他试剂">
+				<SOLUTION name="AlOH&lt;sub&gt;3&lt;/sub&gt;" description="氢氧化铝" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="76" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="NaOH" description="氢氧化钠" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="115" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Sucrose" description="蔗糖" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="117" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Cl&lt;sub&gt;2&lt;/sub&gt; 水" description="氯水" volume="0.1">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="105" amount="0.0012"/>
+				</SOLUTION>
+				<SOLUTION name="Br&lt;sub&gt;2&lt;/sub&gt; 水" description="溴水" volume="0.1">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="106" amount="0.00019"/>
+				</SOLUTION>
+				<SOLUTION name="I&lt;sub&gt;2&lt;/sub&gt; 水" description="碘水" volume="0.1">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="107" amount="0.002"/>
+				</SOLUTION>
+				<SOLUTION name="乙二醇" description="乙二醇" volume="0.1">
+					<SPECIES_REF id="110" amount="1.786"/>
+				</SOLUTION>
+				<SOLUTION name="乙醇" description="乙醇" volume="0.1">
+					<SPECIES_REF id="99" amount="1.804"/>
 				</SOLUTION>
 </DIRECTORY>
 
