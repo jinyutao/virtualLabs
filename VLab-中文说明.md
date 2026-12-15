@@ -13,6 +13,7 @@
 | **怎么加其他试剂** | 储藏室是纯文本 XML：`species.xml`（物质）+ `reactions.xml`（反应）+ `filesystem.xml`（货架上摆哪瓶）。界面里没有"新建物质"按钮。已加好 0.1M 硫酸铜示例 |
 | **能改字号吗** | 能，但程序里没有设置项——字号（11/10 点）写死在 jar 里。已生成 15 点副本 `vlab-bigfont.jar`（双击 `启动-中文-大字体.bat`），想换字号用第 4 节的脚本 |
 | **中英能共用数据吗** | 能。现已改成：`species.xml / reactions.xml / spectra.xml` 中英共用，只有 `filesystem.xml` 分中英两份 |
+| **其他作业包里的试剂呢** | 已把英文作业包里 57 个新物种 + 35 条反应并入基础库（`default\`），"其他试剂 / Other Reagents" 下现有 **50 瓶** 可用的新试剂，详见第 8 节 |
 
 ---
 
@@ -262,3 +263,35 @@ java -jar vlab.jar -l zh -p assignments/mylab/lab_zh.xml
 ```
 
 `-l` 管界面语言（查 `lang.xml`），`-p` 管用哪份数据，两者独立（实测 `-l zh -p assignments/Default_en.xml` = 中文界面 + 英文货架）。想让程序**自动**按语言选入口，文件名必须是 `assignments\Default_<lang>.xml`，没有别的命名规则，而且会顶掉自带的那份。
+
+---
+
+## 8. 从其他作业包并入的新试剂（第 8 节）
+
+以 `default\` 的 61 个物种（0–60，含 Cu²⁺）为基础，扫描了全部英文作业包的 `species.xml / reactions.xml / spectra.xml`，把**真实化学品**并入了共享知识库：
+
+- **`default\species.xml`**：追加 **57 个**新物种，id **61–117**
+- **`default\reactions.xml`**：追加 **35 条**反应（溶解、沉淀、金属置换、卤素置换、KMnO₄ 氧化还原、KHP 电离、NaOH 溶解、Co 配位、Ag₃AsO₄ 沉淀等）
+- **`default\filesystem.xml` / `default_zh\filesystem.xml`**：在「Other Reagents / 其他试剂」里各加 **49** 个新瓶子（原有 1 个 0.1M CuSO₄ 示例，现共 **50** 瓶）
+- 完整清单见根目录 `vlab-extend-report.txt`
+
+来源包：`solubility\sol`、`solubility\sol2`、`solubility\cuclsolu`、`stoichiometry\kmno4col_es`、`acidbase\titration`、`molarity\molarsoln`、`molarity\alcohol`、`redox\redox`、`dandsh`、`quant\arsgrav`、`equilibrium\cobalt`、`thermochemistry\freeze`、`thermochemistry\heatrxn`（只取物种）、`stoichiometry\hslimit1`、`molarity\cola_es`
+
+**新瓶子（其他试剂）目录：**
+
+| 类别 | 内容 |
+|---|---|
+| 固体（SolidBottle，1 mol） | 氯化钾、硝酸钾、硝酸钠、硫酸铈(III)、氯化锂、氯酸钾、重铬酸钾、硫酸铜(II)、碳酸铅(II)、氯化铅(II)、氢氧化铝、碳酸银、硫酸银、磷酸钙、硫酸锶、碘酸锶、氯化亚铜、高锰酸钾、硫酸亚铁铵(六水)、氯化镁、硫酸钠、硫酸镁、十水硫酸钠、氢氧化钠、硝酸银、砷酸银、蔗糖、铜、镁、锌、铅、铁、铝 |
+| 纯液体 | 乙醇（100 mL）、乙二醇（100 mL） |
+| 溶液 | 0.5M KHP、氯水、溴水、碘水 |
+| 额外溶液 | 0.10M Cu(NO₃)₂、0.10M Mg(NO₃)₂、0.10M Zn(NO₃)₂、0.10M Pb(NO₃)₂、0.20M AgNO₃、0.1M NaBr、0.1M NaCl、0.1M NaI、1M CoCl₂、0.01M Na₃AsO₄ |
+
+**没有并入的东西**（避免污染基础库）：题目代号类（`Unknown_*`、`Compound*`、`Metal 1-3`、`Dye*`、单字母 `A/B/C…`、`DNA*`、`ATP/ADP/Enzyme`、`HProtein`、`Solar*` 等）、各语种指示剂同义词（`NaranjaDeMetilo*`、`Fenolftaleína*`…）、写法重复的 `SO4⁻`、`N₂H₄/N₂H₅⁺`、未知酸候选（`C14H12O2` 等）、缺热力学数据的葡萄糖、正己烷，以及液体/气体溶液里没有物性的条目。
+
+**注意点：**
+
+1. 新物质的 ΔH/ΔS 等数据取自**第一个**定义它的作业包；与基础库重名的物种（如 Cu²⁺、SO₄²⁻、Cl⁻）一律沿用基础库的数值，不覆盖。
+2. `thermochemistry\heatrxn` 的 `reactions.xml` 注释非法（XML 解析失败），只取了它的 NaOH 物种，NaOH 的溶解反应（NaOH → Na⁺ + OH⁻）是手工补的。
+3. 只加了瓶子给有 `state="s"` / `"l"` 或被手工指定的物种；纯离子（K⁺、Fe²⁺、MnO₄⁻ 等）不单独出瓶，靠溶解放出来。
+4. 新物种 id 从 61 起连续编号；若以后再加，从 118 往后接，别复用。
+5. 试过：`-l zh` 与英文两种模式启动都正常，没有新增报错。

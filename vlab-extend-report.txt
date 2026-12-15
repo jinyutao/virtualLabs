@@ -1,0 +1,371 @@
+SPECIES 61 | kcl | KCl | state=s | solubility\sol
+SPECIES 62 | k+ | K<sup>+</sup> | state= | solubility\sol
+SPECIES 63 | kno3 | KNO<sub>3</sub> | state=s | solubility\sol
+SPECIES 64 | nano3 | NaNO<sub>3</sub> | state=s | solubility\sol
+SPECIES 65 | ce2(so4)3 | Ce<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> | state=s | solubility\sol
+SPECIES 66 | ce3+ | Ce<sup>+3</sup> | state= | solubility\sol
+SPECIES 67 | licl | LiCl | state=s | solubility\sol
+SPECIES 68 | li+ | Li<sup>+</sup> | state= | solubility\sol
+SPECIES 69 | kclo3 | KClO<sub>3</sub> | state=s | solubility\sol
+SPECIES 70 | k2cr2o7 | K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> | state=s | solubility\sol
+SPECIES 71 | cr2o72- | Cr<sub>2</sub>O<sub>7</sub><sup>-2</sup> | state= | solubility\sol
+SPECIES 72 | cuso4 | CuSO<sub>4</sub> | state=s | solubility\sol
+SPECIES 73 | pbco3 | PbCO<sub>3</sub> | state=s | solubility\sol2
+SPECIES 74 | pb2+ | Pb<sup>+2</sup> | state= | solubility\sol2
+SPECIES 75 | pbcl2 | PbCl<sub>2</sub> | state=s | solubility\sol2
+SPECIES 76 | aloh3 | AlOH<sub>3</sub> | state=s | solubility\sol2
+SPECIES 77 | al3+ | Al<sup>+3</sup> | state= | solubility\sol2
+SPECIES 78 | ag2co3 | Ag<sub>2</sub>CO<sub>3</sub> | state=s | solubility\sol2
+SPECIES 79 | ag2so4 | Ag<sub>2</sub>SO<sub>4</sub> | state=s | solubility\sol2
+SPECIES 80 | ca3(po4)2 | Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub> | state=s | solubility\sol2
+SPECIES 81 | srso4 | SrSO<sub>4</sub> | state=s | solubility\sol2
+SPECIES 82 | sr2+ | Sr<sup>+2</sup> | state= | solubility\sol2
+SPECIES 83 | sr(io3)2 | Sr(IO<sub>3</sub>)<sub>2</sub> | state=s | solubility\sol2
+SPECIES 84 | io3- | IO<sub>3</sub><sup>-</sup> | state= | solubility\sol2
+SPECIES 85 | cucl | CuCl | state=s | solubility\cuclsolu
+SPECIES 86 | cu+ | Cu<sup>+</sup> | state= | solubility\cuclsolu
+SPECIES 87 | kmno4 | KMnO<sub>4</sub> | state=s | stoichiometry\kmno4col_es
+SPECIES 88 | fe(nh4)2(so4)2·6h2o | Fe(NH<sub>4</sub>)<sub>2</sub>(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O | state=s | stoichiometry\kmno4col_es
+SPECIES 89 | mno4- | MnO<sub>4</sub><sup>-</sup> | state= | stoichiometry\kmno4col_es
+SPECIES 90 | fe2+ | Fe<sup>+2</sup> | state= | stoichiometry\kmno4col_es
+SPECIES 91 | fe3+ | Fe<sup>+3</sup> | state= | stoichiometry\kmno4col_es
+SPECIES 92 | mn2+ | Mn<sup>+2</sup> | state= | stoichiometry\kmno4col_es
+SPECIES 93 | khp | KHP | state= | acidbase\titration
+SPECIES 94 | khp- | KHP<sup>-</sup> | state= | acidbase\titration
+SPECIES 95 | mgcl2 | MgCl<sub>2</sub> | state=s | molarity\molarsoln
+SPECIES 96 | na2so4 | Na<sub>2</sub>SO<sub>4</sub> | state=s | molarity\molarsoln
+SPECIES 97 | mgso4 | MgSO<sub>4</sub> | state=s | molarity\molarsoln
+SPECIES 98 | na2so410h2o | Na<sub>2</sub>SO<sub>4</sub> 10H<sub>2</sub>O | state=s | molarity\molarsoln
+SPECIES 99 | ethanol | Ethanol | state=l | molarity\alcohol
+SPECIES 100 | cu | Cu | state=s | redox\redox
+SPECIES 101 | mg | Mg | state=s | redox\redox
+SPECIES 102 | zn | Zn | state=s | redox\redox
+SPECIES 103 | pb | Pb | state=s | redox\redox
+SPECIES 104 | zn2+ | Zn<sup>2+</sup> | state= | redox\redox
+SPECIES 105 | cl2 | Cl<sub>2</sub> | state=aq | redox\redox
+SPECIES 106 | br2 | Br<sub>2</sub> | state=aq | redox\redox
+SPECIES 107 | i2 | I<sub>2</sub> | state=aq | redox\redox
+SPECIES 108 | fe | Fe | state=s | dandsh
+SPECIES 109 | al | Al | state=s | dandsh
+SPECIES 110 | ethyleneglycol | Ethyleneglycol | state=aq | dandsh
+SPECIES 111 | aso43- | AsO<sub>4</sub><sup>-3</sup> | state=aq | quant\arsgrav
+SPECIES 112 | ag3aso4 | Ag<sub>3</sub>AsO<sub>4</sub> | state=s | quant\arsgrav
+SPECIES 113 | co(h2o)62+ | Co(H<sub>2</sub>O)<sub>6</sub><sup>2+</sup> | state= | equilibrium\cobalt
+SPECIES 114 | cocl42- | CoCl<sub>4</sub><sup>2-</sup> | state= | equilibrium\cobalt
+SPECIES 115 | naoh | NaOH | state=s | thermochemistry\heatrxn
+SPECIES 116 | agno3 | AgNO<sub>3</sub> | state=s | stoichiometry\hslimit1
+SPECIES 117 | sucrose | Sucrose | state=s | molarity\cola_es
+
+REACTIONS:
+	<REACTION>
+		<SPECIES_REF id="7" coefficient="1"/>
+		<SPECIES_REF id="61" coefficient="-1"/>
+		<SPECIES_REF id="62" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="3" coefficient="1"/>
+		<SPECIES_REF id="62" coefficient="1"/>
+		<SPECIES_REF id="63" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="3" coefficient="1"/>
+		<SPECIES_REF id="8" coefficient="1"/>
+		<SPECIES_REF id="64" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="30" coefficient="3"/>
+		<SPECIES_REF id="65" coefficient="-1"/>
+		<SPECIES_REF id="66" coefficient="2"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="7" coefficient="1"/>
+		<SPECIES_REF id="67" coefficient="-1"/>
+		<SPECIES_REF id="68" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="9" coefficient="1"/>
+		<SPECIES_REF id="62" coefficient="1"/>
+		<SPECIES_REF id="69" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="62" coefficient="2"/>
+		<SPECIES_REF id="70" coefficient="-1"/>
+		<SPECIES_REF id="71" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="30" coefficient="1"/>
+		<SPECIES_REF id="60" coefficient="1"/>
+		<SPECIES_REF id="72" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="28" coefficient="1"/>
+		<SPECIES_REF id="73" coefficient="-1"/>
+		<SPECIES_REF id="74" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="7" coefficient="2"/>
+		<SPECIES_REF id="74" coefficient="1"/>
+		<SPECIES_REF id="75" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="2" coefficient="3"/>
+		<SPECIES_REF id="76" coefficient="-1"/>
+		<SPECIES_REF id="77" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="28" coefficient="1"/>
+		<SPECIES_REF id="58" coefficient="2"/>
+		<SPECIES_REF id="78" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="30" coefficient="1"/>
+		<SPECIES_REF id="58" coefficient="2"/>
+		<SPECIES_REF id="79" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="40" coefficient="2"/>
+		<SPECIES_REF id="54" coefficient="3"/>
+		<SPECIES_REF id="80" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="30" coefficient="1"/>
+		<SPECIES_REF id="81" coefficient="-1"/>
+		<SPECIES_REF id="82" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="82" coefficient="1"/>
+		<SPECIES_REF id="83" coefficient="-1"/>
+		<SPECIES_REF id="84" coefficient="2"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="7" coefficient="1"/>
+		<SPECIES_REF id="85" coefficient="-1"/>
+		<SPECIES_REF id="86" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="62" coefficient="1"/>
+		<SPECIES_REF id="87" coefficient="-1"/>
+		<SPECIES_REF id="89" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="0" coefficient="6"/>
+		<SPECIES_REF id="30" coefficient="2"/>
+		<SPECIES_REF id="36" coefficient="2"/>
+		<SPECIES_REF id="88" coefficient="-1"/>
+		<SPECIES_REF id="90" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="0" coefficient="4"/>
+		<SPECIES_REF id="1" coefficient="-8"/>
+		<SPECIES_REF id="89" coefficient="-1"/>
+		<SPECIES_REF id="90" coefficient="-5"/>
+		<SPECIES_REF id="91" coefficient="5"/>
+		<SPECIES_REF id="92" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="1" coefficient="1"/>
+		<SPECIES_REF id="93" coefficient="-1"/>
+		<SPECIES_REF id="94" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="7" coefficient="2"/>
+		<SPECIES_REF id="52" coefficient="1"/>
+		<SPECIES_REF id="95" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="60" coefficient="-1"/>
+		<SPECIES_REF id="74" coefficient="1"/>
+		<SPECIES_REF id="100" coefficient="1"/>
+		<SPECIES_REF id="103" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="60" coefficient="-1"/>
+		<SPECIES_REF id="100" coefficient="1"/>
+		<SPECIES_REF id="102" coefficient="-1"/>
+		<SPECIES_REF id="104" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="52" coefficient="1"/>
+		<SPECIES_REF id="60" coefficient="-1"/>
+		<SPECIES_REF id="100" coefficient="1"/>
+		<SPECIES_REF id="101" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="74" coefficient="-1"/>
+		<SPECIES_REF id="102" coefficient="-1"/>
+		<SPECIES_REF id="103" coefficient="1"/>
+		<SPECIES_REF id="104" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="52" coefficient="1"/>
+		<SPECIES_REF id="74" coefficient="-1"/>
+		<SPECIES_REF id="101" coefficient="-1"/>
+		<SPECIES_REF id="103" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="52" coefficient="1"/>
+		<SPECIES_REF id="101" coefficient="-1"/>
+		<SPECIES_REF id="102" coefficient="1"/>
+		<SPECIES_REF id="104" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="5" coefficient="-2"/>
+		<SPECIES_REF id="7" coefficient="2"/>
+		<SPECIES_REF id="105" coefficient="-1"/>
+		<SPECIES_REF id="106" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="4" coefficient="-2"/>
+		<SPECIES_REF id="7" coefficient="2"/>
+		<SPECIES_REF id="105" coefficient="-1"/>
+		<SPECIES_REF id="107" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="4" coefficient="-2"/>
+		<SPECIES_REF id="5" coefficient="2"/>
+		<SPECIES_REF id="106" coefficient="-1"/>
+		<SPECIES_REF id="107" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="58" coefficient="-3"/>
+		<SPECIES_REF id="111" coefficient="-1"/>
+		<SPECIES_REF id="112" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="7" coefficient="-4"/>
+		<SPECIES_REF id="113" coefficient="-1"/>
+		<SPECIES_REF id="114" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="3" coefficient="1"/>
+		<SPECIES_REF id="58" coefficient="1"/>
+		<SPECIES_REF id="116" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="8" coefficient="1"/>
+		<SPECIES_REF id="2" coefficient="1"/>
+		<SPECIES_REF id="115" coefficient="-1"/>
+	</REACTION>
+SPECTRA:
+BOTTLES(zh):
+				<SOLUTION name="KCl" description="氯化钾" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="61" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="KNO&lt;sub&gt;3&lt;/sub&gt;" description="硝酸钾" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="63" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="NaNO&lt;sub&gt;3&lt;/sub&gt;" description="硝酸钠" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="64" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Ce&lt;sub&gt;2&lt;/sub&gt;(SO&lt;sub&gt;4&lt;/sub&gt;)&lt;sub&gt;3&lt;/sub&gt;" description="硫酸铈(III)" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="65" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="LiCl" description="氯化锂" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="67" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="KClO&lt;sub&gt;3&lt;/sub&gt;" description="氯酸钾" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="69" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="K&lt;sub&gt;2&lt;/sub&gt;Cr&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;7&lt;/sub&gt;" description="重铬酸钾" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="70" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="CuSO&lt;sub&gt;4&lt;/sub&gt;" description="硫酸铜(II)" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="72" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="PbCO&lt;sub&gt;3&lt;/sub&gt;" description="碳酸铅(II)" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="73" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="PbCl&lt;sub&gt;2&lt;/sub&gt;" description="氯化铅(II)" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="75" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="AlOH&lt;sub&gt;3&lt;/sub&gt;" description="氢氧化铝" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="76" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Ag&lt;sub&gt;2&lt;/sub&gt;CO&lt;sub&gt;3&lt;/sub&gt;" description="碳酸银" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="78" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Ag&lt;sub&gt;2&lt;/sub&gt;SO&lt;sub&gt;4&lt;/sub&gt;" description="硫酸银" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="79" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Ca&lt;sub&gt;3&lt;/sub&gt;(PO&lt;sub&gt;4&lt;/sub&gt;)&lt;sub&gt;2&lt;/sub&gt;" description="磷酸钙" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="80" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="SrSO&lt;sub&gt;4&lt;/sub&gt;" description="硫酸锶" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="81" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Sr(IO&lt;sub&gt;3&lt;/sub&gt;)&lt;sub&gt;2&lt;/sub&gt;" description="碘酸锶" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="83" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="CuCl" description="氯化亚铜" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="85" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="KMnO&lt;sub&gt;4&lt;/sub&gt;" description="高锰酸钾" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="87" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Fe(NH&lt;sub&gt;4&lt;/sub&gt;)&lt;sub&gt;2&lt;/sub&gt;(SO&lt;sub&gt;4&lt;/sub&gt;)&lt;sub&gt;2&lt;/sub&gt;·6H&lt;sub&gt;2&lt;/sub&gt;O" description="硫酸亚铁铵(六水)" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="88" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="MgCl&lt;sub&gt;2&lt;/sub&gt;" description="氯化镁" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="95" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Na&lt;sub&gt;2&lt;/sub&gt;SO&lt;sub&gt;4&lt;/sub&gt;" description="硫酸钠" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="96" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="MgSO&lt;sub&gt;4&lt;/sub&gt;" description="硫酸镁" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="97" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Na&lt;sub&gt;2&lt;/sub&gt;SO&lt;sub&gt;4&lt;/sub&gt; 10H&lt;sub&gt;2&lt;/sub&gt;O" description="十水硫酸钠" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="98" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="NaOH" description="氢氧化钠" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="115" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="AgNO&lt;sub&gt;3&lt;/sub&gt;" description="硝酸银" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="116" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Ag&lt;sub&gt;3&lt;/sub&gt;AsO&lt;sub&gt;4&lt;/sub&gt;" description="砷酸银" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="112" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Sucrose" description="蔗糖" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="117" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Cu" description="铜" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="100" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Mg" description="镁" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="101" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Zn" description="锌" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="102" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Pb" description="铅" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="103" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Fe" description="铁" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="108" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Al" description="铝" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="109" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="0.5M KHP" description="0.5M 邻苯二甲酸氢钾" volume="0.1">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="93" amount="0.05"/>
+				</SOLUTION>
+				<SOLUTION name="Cl&lt;sub&gt;2&lt;/sub&gt; 水" description="氯水" volume="0.1">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="105" amount="0.0012"/>
+				</SOLUTION>
+				<SOLUTION name="Br&lt;sub&gt;2&lt;/sub&gt; 水" description="溴水" volume="0.1">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="106" amount="0.00019"/>
+				</SOLUTION>
+				<SOLUTION name="I&lt;sub&gt;2&lt;/sub&gt; 水" description="碘水" volume="0.1">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="107" amount="0.002"/>
+				</SOLUTION>
+				<SOLUTION name="乙二醇" description="乙二醇" volume="0.1">
+					<SPECIES_REF id="110" amount="1.786"/>
+				</SOLUTION>
+				<SOLUTION name="乙醇" description="乙醇" volume="0.1">
+					<SPECIES_REF id="99" amount="1.804"/>
+				</SOLUTION>

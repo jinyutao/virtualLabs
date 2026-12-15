@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 
 <REACTIONS>
 	<!--  H<sup>+</sup> +  OH<sup>-</sup> ->  H<sub>2</sub>O -->
@@ -204,4 +204,194 @@
 		<SPECIES_REF id="59" coefficient="-1"/>
 		<SPECIES_REF id="7" coefficient="1"/>
 	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="7" coefficient="1"/>
+		<SPECIES_REF id="61" coefficient="-1"/>
+		<SPECIES_REF id="62" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="3" coefficient="1"/>
+		<SPECIES_REF id="62" coefficient="1"/>
+		<SPECIES_REF id="63" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="3" coefficient="1"/>
+		<SPECIES_REF id="8" coefficient="1"/>
+		<SPECIES_REF id="64" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="30" coefficient="3"/>
+		<SPECIES_REF id="65" coefficient="-1"/>
+		<SPECIES_REF id="66" coefficient="2"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="7" coefficient="1"/>
+		<SPECIES_REF id="67" coefficient="-1"/>
+		<SPECIES_REF id="68" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="9" coefficient="1"/>
+		<SPECIES_REF id="62" coefficient="1"/>
+		<SPECIES_REF id="69" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="62" coefficient="2"/>
+		<SPECIES_REF id="70" coefficient="-1"/>
+		<SPECIES_REF id="71" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="30" coefficient="1"/>
+		<SPECIES_REF id="60" coefficient="1"/>
+		<SPECIES_REF id="72" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="28" coefficient="1"/>
+		<SPECIES_REF id="73" coefficient="-1"/>
+		<SPECIES_REF id="74" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="7" coefficient="2"/>
+		<SPECIES_REF id="74" coefficient="1"/>
+		<SPECIES_REF id="75" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="2" coefficient="3"/>
+		<SPECIES_REF id="76" coefficient="-1"/>
+		<SPECIES_REF id="77" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="28" coefficient="1"/>
+		<SPECIES_REF id="58" coefficient="2"/>
+		<SPECIES_REF id="78" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="30" coefficient="1"/>
+		<SPECIES_REF id="58" coefficient="2"/>
+		<SPECIES_REF id="79" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="40" coefficient="2"/>
+		<SPECIES_REF id="54" coefficient="3"/>
+		<SPECIES_REF id="80" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="30" coefficient="1"/>
+		<SPECIES_REF id="81" coefficient="-1"/>
+		<SPECIES_REF id="82" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="82" coefficient="1"/>
+		<SPECIES_REF id="83" coefficient="-1"/>
+		<SPECIES_REF id="84" coefficient="2"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="7" coefficient="1"/>
+		<SPECIES_REF id="85" coefficient="-1"/>
+		<SPECIES_REF id="86" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="62" coefficient="1"/>
+		<SPECIES_REF id="87" coefficient="-1"/>
+		<SPECIES_REF id="89" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="0" coefficient="6"/>
+		<SPECIES_REF id="30" coefficient="2"/>
+		<SPECIES_REF id="36" coefficient="2"/>
+		<SPECIES_REF id="88" coefficient="-1"/>
+		<SPECIES_REF id="90" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="0" coefficient="4"/>
+		<SPECIES_REF id="1" coefficient="-8"/>
+		<SPECIES_REF id="89" coefficient="-1"/>
+		<SPECIES_REF id="90" coefficient="-5"/>
+		<SPECIES_REF id="91" coefficient="5"/>
+		<SPECIES_REF id="92" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="1" coefficient="1"/>
+		<SPECIES_REF id="93" coefficient="-1"/>
+		<SPECIES_REF id="94" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="7" coefficient="2"/>
+		<SPECIES_REF id="52" coefficient="1"/>
+		<SPECIES_REF id="95" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="60" coefficient="-1"/>
+		<SPECIES_REF id="74" coefficient="1"/>
+		<SPECIES_REF id="100" coefficient="1"/>
+		<SPECIES_REF id="103" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="60" coefficient="-1"/>
+		<SPECIES_REF id="100" coefficient="1"/>
+		<SPECIES_REF id="102" coefficient="-1"/>
+		<SPECIES_REF id="104" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="52" coefficient="1"/>
+		<SPECIES_REF id="60" coefficient="-1"/>
+		<SPECIES_REF id="100" coefficient="1"/>
+		<SPECIES_REF id="101" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="74" coefficient="-1"/>
+		<SPECIES_REF id="102" coefficient="-1"/>
+		<SPECIES_REF id="103" coefficient="1"/>
+		<SPECIES_REF id="104" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="52" coefficient="1"/>
+		<SPECIES_REF id="74" coefficient="-1"/>
+		<SPECIES_REF id="101" coefficient="-1"/>
+		<SPECIES_REF id="103" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="52" coefficient="1"/>
+		<SPECIES_REF id="101" coefficient="-1"/>
+		<SPECIES_REF id="102" coefficient="1"/>
+		<SPECIES_REF id="104" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="5" coefficient="-2"/>
+		<SPECIES_REF id="7" coefficient="2"/>
+		<SPECIES_REF id="105" coefficient="-1"/>
+		<SPECIES_REF id="106" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="4" coefficient="-2"/>
+		<SPECIES_REF id="7" coefficient="2"/>
+		<SPECIES_REF id="105" coefficient="-1"/>
+		<SPECIES_REF id="107" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="4" coefficient="-2"/>
+		<SPECIES_REF id="5" coefficient="2"/>
+		<SPECIES_REF id="106" coefficient="-1"/>
+		<SPECIES_REF id="107" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="58" coefficient="-3"/>
+		<SPECIES_REF id="111" coefficient="-1"/>
+		<SPECIES_REF id="112" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="7" coefficient="-4"/>
+		<SPECIES_REF id="113" coefficient="-1"/>
+		<SPECIES_REF id="114" coefficient="1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="3" coefficient="1"/>
+		<SPECIES_REF id="58" coefficient="1"/>
+		<SPECIES_REF id="116" coefficient="-1"/>
+	</REACTION>
+	<REACTION>
+		<SPECIES_REF id="8" coefficient="1"/>
+		<SPECIES_REF id="2" coefficient="1"/>
+		<SPECIES_REF id="115" coefficient="-1"/>
+	</REACTION>
+
 </REACTIONS>

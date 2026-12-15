@@ -375,4 +375,62 @@
 					colorConcentration=".5"
 					molecularWeight="63.546"/>
 
+<SPECIES id="61" name="KCl" enthalpy="-436.75" entropy="82.59" molecularWeight="74.56" density="1.984" state="s" />
+<SPECIES id="62" name="K&lt;sup&gt;+&lt;/sup&gt;" enthalpy="-257.51623678712923" entropy="91.22701123467536" molecularWeight="39.10" />
+<SPECIES id="63" name="KNO&lt;sub&gt;3&lt;/sub&gt;" enthalpy="-511.44666998203246" entropy="52.23873404635833" molecularWeight="101.097" state="s" />
+<SPECIES id="64" name="NaNO&lt;sub&gt;3&lt;/sub&gt;" enthalpy="-458.35913872806526" entropy="121.36118129963981" molecularWeight="84.997" density="2.261" state="s" />
+<SPECIES id="65" name="Ce&lt;sub&gt;2&lt;/sub&gt;(SO&lt;sub&gt;4&lt;/sub&gt;)&lt;sub&gt;3&lt;/sub&gt;" enthalpy="-3056.647441979171" entropy="739.1928564111283" molecularWeight="568.42" density="3.912" state="s" />
+<SPECIES id="66" name="Ce&lt;sup&gt;+3&lt;/sup&gt;" enthalpy="-240.12" entropy="59.0" molecularWeight="140.1" />
+<SPECIES id="67" name="LiCl" enthalpy="-408.61" entropy="59.33" molecularWeight="42.4" density="2.1" state="s" />
+<SPECIES id="68" name="Li&lt;sup&gt;+&lt;/sup&gt;" enthalpy="-278.49" entropy="13.4" molecularWeight="6.941" />
+<SPECIES id="69" name="KClO&lt;sub&gt;3&lt;/sub&gt;" enthalpy="-404.0720205836989" entropy="101.03436217616536" molecularWeight="122.55" density="2.3" state="s" />
+<SPECIES id="70" name="K&lt;sub&gt;2&lt;/sub&gt;Cr&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;7&lt;/sub&gt;" enthalpy="-2079.395416501965" entropy="211.11823665401621" molecularWeight="294.18" density="2.676" hue="0" saturation="100" value="85" colorConcentration=".03" state="s" />
+<SPECIES id="71" name="Cr&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;7&lt;/sub&gt;&lt;sup&gt;-2&lt;/sup&gt;" enthalpy="-1490.3" entropy="261.9" hue="49" saturation="87" value="100" colorConcentration=".1" molecularWeight="216" />
+<SPECIES id="72" name="CuSO&lt;sub&gt;4&lt;/sub&gt;" enthalpy="-872.6489899998844" entropy="-180.8367605634999" molecularWeight="159.6" density="3.603" state="s" />
+<SPECIES id="73" name="PbCO&lt;sub&gt;3&lt;/sub&gt;" enthalpy="-272.1" entropy="96.2" molecularWeight="267.2" state="s" />
+<SPECIES id="74" name="Pb&lt;sup&gt;+2&lt;/sup&gt;" enthalpy="1.0" entropy="18.0" />
+<SPECIES id="75" name="PbCl&lt;sub&gt;2&lt;/sub&gt;" enthalpy="-272.1" entropy="433.6362649332013" molecularWeight="278.106" state="s" />
+<SPECIES id="76" name="AlOH&lt;sub&gt;3&lt;/sub&gt;" enthalpy="-272.1" entropy="96.2" molecularWeight="78.00 " state="s" />
+<SPECIES id="77" name="Al&lt;sup&gt;+3&lt;/sup&gt;" enthalpy="-531.3999999999999" entropy="-3674.56377700301" />
+<SPECIES id="78" name="Ag&lt;sub&gt;2&lt;/sub&gt;CO&lt;sub&gt;3&lt;/sub&gt;" enthalpy="-272.1" entropy="-215.93816212655133" molecularWeight="275.75" hue="75" saturation="100" value="100" colorConcentration=".2" state="s" />
+<SPECIES id="79" name="Ag&lt;sub&gt;2&lt;/sub&gt;SO&lt;sub&gt;4&lt;/sub&gt;" enthalpy="-715.9" entropy="497.7844347584604" molecularWeight="311.87" state="s" />
+<SPECIES id="80" name="Ca&lt;sub&gt;3&lt;/sub&gt;(PO&lt;sub&gt;4&lt;/sub&gt;)&lt;sub&gt;2&lt;/sub&gt;" enthalpy="-4137.599999999999" entropy="236.0" molecularWeight="308.24" state="s" />
+<SPECIES id="81" name="SrSO&lt;sub&gt;4&lt;/sub&gt;" enthalpy="-272.1" entropy="96.2" molecularWeight="183.69" state="s" />
+<SPECIES id="82" name="Sr&lt;sup&gt;+2&lt;/sup&gt;" enthalpy="-547.0" entropy="-4019.4646158625164" />
+<SPECIES id="83" name="Sr(IO&lt;sub&gt;3&lt;/sub&gt;)&lt;sub&gt;2&lt;/sub&gt;" enthalpy="-413.6" entropy="236.0" molecularWeight="437.42" state="s" />
+<SPECIES id="84" name="IO&lt;sub&gt;3&lt;/sub&gt;&lt;sup&gt;-&lt;/sup&gt;" enthalpy="-221.3" entropy="1099.856087539829" />
+<SPECIES id="85" name="CuCl" state="s" molecularWeight="98.9959" enthalpy="-137.2" entropy="86.2" hue="200" saturation="12" value="100" colorConcentration=".3" />
+<SPECIES id="86" name="Cu&lt;sup&gt;+&lt;/sup&gt;" enthalpy="71.67" entropy="40.6" />
+<SPECIES id="87" name="KMnO&lt;sub&gt;4&lt;/sub&gt;" enthalpy="-837.2" entropy="171.71" state="s" molecularWeight="158.03" hue="300" saturation="100" value="24" colorConcentration=".00001" />
+<SPECIES id="88" name="Fe(NH&lt;sub&gt;4&lt;/sub&gt;)&lt;sub&gt;2&lt;/sub&gt;(SO&lt;sub&gt;4&lt;/sub&gt;)&lt;sub&gt;2&lt;/sub&gt;·6H&lt;sub&gt;2&lt;/sub&gt;O" enthalpy="-3884.1" entropy="460" state="s" molecularWeight="392.13" hue="90" saturation="80" value="90" colorConcentration=".00001" />
+<SPECIES id="89" name="MnO&lt;sub&gt;4&lt;/sub&gt;&lt;sup&gt;-&lt;/sup&gt;" enthalpy="-541.4" entropy="191.2" molecularWeight="118.93" hue="330" saturation="100" value="40" colorConcentration=".0005" />
+<SPECIES id="90" name="Fe&lt;sup&gt;+2&lt;/sup&gt;" enthalpy="-89.1" entropy="-137.7" molecularWeight="55.845" />
+<SPECIES id="91" name="Fe&lt;sup&gt;+3&lt;/sup&gt;" enthalpy="-48.5" entropy="-315.9" molecularWeight="55.845" hue="60" saturation="100" value="75" colorConcentration=".05" />
+<SPECIES id="92" name="Mn&lt;sup&gt;+2&lt;/sup&gt;" enthalpy="-220.75" entropy="-73.5" molecularWeight="54.938" />
+<SPECIES id="93" name="KHP" enthalpy="-1292.14" entropy="-33.5" />
+<SPECIES id="94" name="KHP&lt;sup&gt;-&lt;/sup&gt;" enthalpy="-1277.4" entropy="-83.6151056030113" />
+<SPECIES id="95" name="MgCl&lt;sub&gt;2&lt;/sub&gt;" enthalpy="-641.32" entropy="89.62" molecularWeight="95.22" density="2.316" state="s" />
+<SPECIES id="96" name="Na&lt;sub&gt;2&lt;/sub&gt;SO&lt;sub&gt;4&lt;/sub&gt;" enthalpy="-1387.08" entropy="149.58" molecularWeight="142.04" density="2.68" state="s" />
+<SPECIES id="97" name="MgSO&lt;sub&gt;4&lt;/sub&gt;" enthalpy="-1284.9" entropy="91.6" molecularWeight="120.37" density="2.66" state="s" />
+<SPECIES id="98" name="Na&lt;sub&gt;2&lt;/sub&gt;SO&lt;sub&gt;4&lt;/sub&gt; 10H&lt;sub&gt;2&lt;/sub&gt;O" enthalpy="-1445.29" entropy="-50.4" molecularWeight="322.19" density="1.464" state="s" />
+<SPECIES entropy="160" name="Ethanol" state="l" enthalpy="-277.6" molecularWeight="46.07" density="0.830925" specificHeat="0.586" id="99" />
+<SPECIES state="s" name="Cu" id="100" colorConcentration="5.0E-5" enthalpy="0.0" molecularWeight="63.546" saturation="72" hue="27" entropy="33.2" value="73" />
+<SPECIES state="s" name="Mg" id="101" colorConcentration="5.0E-5" enthalpy="0.0" molecularWeight="24.3" saturation="4" hue="312" entropy="32.7" value="53" />
+<SPECIES state="s" name="Zn" id="102" colorConcentration="5.0E-5" enthalpy="0.0" molecularWeight="65.38" saturation="4" hue="218" entropy="41.6" value="48" />
+<SPECIES state="s" name="Pb" id="103" colorConcentration="5.0E-5" enthalpy="0.0" molecularWeight="207.2" saturation="8" hue="340" entropy="64.8" value="44" />
+<SPECIES entropy="109.8" name="Zn&lt;sup&gt;2+&lt;/sup&gt;" enthalpy="-153.39" molecularWeight="65.38" id="104" />
+<SPECIES state="aq" name="Cl&lt;sub&gt;2&lt;/sub&gt;" id="105" colorConcentration="0.02" enthalpy="0.0" molecularWeight="71.0" saturation="53" hue="74" entropy="223.0" value="96" />
+<SPECIES state="aq" name="Br&lt;sub&gt;2&lt;/sub&gt;" id="106" colorConcentration="0.002" enthalpy="0.0" molecularWeight="159.8" saturation="85" hue="42" entropy="152.21" value="72" />
+<SPECIES state="aq" name="I&lt;sub&gt;2&lt;/sub&gt;" id="107" colorConcentration="0.001" enthalpy="0.0" molecularWeight="253.8" saturation="28" hue="328" entropy="116.14" value="83" />
+<SPECIES id="108" name="Fe" enthalpy="0" entropy="0" state="s" molecularWeight="55.84" density="7.87" specificHeat="0.1075" />
+<SPECIES id="109" name="Al" enthalpy="0" entropy="0" state="s" molecularWeight="26.98" density="2.70" specificHeat="0.215" />
+<SPECIES id="110" name="Ethyleneglycol" enthalpy="0" entropy="0" state="aq" molecularWeight="62.07" density="1.1088" waterReplacement="3.107" specificHeat="0.57" />
+<SPECIES entropy="-162.8" name="AsO&lt;sub&gt;4&lt;/sub&gt;&lt;sup&gt;-3&lt;/sup&gt;" state="aq" enthalpy="-888.1" molecularWeight="138.92" id="111" />
+<SPECIES entropy="55.24" name="Ag&lt;sub&gt;3&lt;/sub&gt;AsO&lt;sub&gt;4&lt;/sub&gt;" state="s" enthalpy="-696.9" molecularWeight="462.53" density="6.657" hue="0" saturation="100" value="50" colorConcentration=".000015" id="112" />
+<SPECIES id="113" name="Co(H&lt;sub&gt;2&lt;/sub&gt;O)&lt;sub&gt;6&lt;/sub&gt;&lt;sup&gt;2+&lt;/sup&gt;" enthalpy="0" entropy="0" molecularWeight="120.9" hue="360" saturation="65" value="100" colorConcentration=".2" />
+<SPECIES id="114" name="CoCl&lt;sub&gt;4&lt;/sub&gt;&lt;sup&gt;2-&lt;/sup&gt;" enthalpy="-575.64" entropy="489.21" molecularWeight="90.9" hue="240" saturation="75" value="100" colorConcentration=".2" />
+<SPECIES id="115" name="NaOH" enthalpy="-425.8" entropy="64.46" state="s" molecularWeight="39.9971" density="1.04" />
+<SPECIES id="116" name="AgNO&lt;sub&gt;3&lt;/sub&gt;" enthalpy="-124.39" entropy="72.32" molecularWeight="169.87" density="4.352" state="s" />
+<SPECIES entropy="360.2" name="Sucrose" state="s" enthalpy="-2226.1" molecularWeight="342.3" density="1.587" specificHeat="0.2" id="117" />
+
 </SPECIES_LIST>

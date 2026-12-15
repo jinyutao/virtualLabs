@@ -424,7 +424,178 @@
 					<SPECIES_REF id="60" amount="0.1"/>
 					<SPECIES_REF id="30" amount="0.1"/>
 				</SOLUTION>
-		</DIRECTORY>
+						<SOLUTION name="KCl" description="Potassium chloride" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="61" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="KNO&lt;sub&gt;3&lt;/sub&gt;" description="Potassium nitrate" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="63" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="NaNO&lt;sub&gt;3&lt;/sub&gt;" description="Sodium nitrate" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="64" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Ce&lt;sub&gt;2&lt;/sub&gt;(SO&lt;sub&gt;4&lt;/sub&gt;)&lt;sub&gt;3&lt;/sub&gt;" description="Cerium(III) sulfate" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="65" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="LiCl" description="Lithium chloride" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="67" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="KClO&lt;sub&gt;3&lt;/sub&gt;" description="Potassium chlorate" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="69" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="K&lt;sub&gt;2&lt;/sub&gt;Cr&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;7&lt;/sub&gt;" description="Potassium dichromate" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="70" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="CuSO&lt;sub&gt;4&lt;/sub&gt;" description="Copper(II) sulfate" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="72" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="PbCO&lt;sub&gt;3&lt;/sub&gt;" description="Lead(II) carbonate" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="73" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="PbCl&lt;sub&gt;2&lt;/sub&gt;" description="Lead(II) chloride" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="75" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="AlOH&lt;sub&gt;3&lt;/sub&gt;" description="Aluminium hydroxide" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="76" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Ag&lt;sub&gt;2&lt;/sub&gt;CO&lt;sub&gt;3&lt;/sub&gt;" description="Silver carbonate" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="78" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Ag&lt;sub&gt;2&lt;/sub&gt;SO&lt;sub&gt;4&lt;/sub&gt;" description="Silver sulfate" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="79" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Ca&lt;sub&gt;3&lt;/sub&gt;(PO&lt;sub&gt;4&lt;/sub&gt;)&lt;sub&gt;2&lt;/sub&gt;" description="Calcium phosphate" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="80" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="SrSO&lt;sub&gt;4&lt;/sub&gt;" description="Strontium sulfate" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="81" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Sr(IO&lt;sub&gt;3&lt;/sub&gt;)&lt;sub&gt;2&lt;/sub&gt;" description="Strontium iodate" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="83" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="CuCl" description="Copper(I) chloride" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="85" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="KMnO&lt;sub&gt;4&lt;/sub&gt;" description="Potassium permanganate" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="87" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Fe(NH&lt;sub&gt;4&lt;/sub&gt;)&lt;sub&gt;2&lt;/sub&gt;(SO&lt;sub&gt;4&lt;/sub&gt;)&lt;sub&gt;2&lt;/sub&gt;·6H&lt;sub&gt;2&lt;/sub&gt;O" description="Ammonium iron(II) sulfate hexahydrate" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="88" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="MgCl&lt;sub&gt;2&lt;/sub&gt;" description="Magnesium chloride" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="95" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Na&lt;sub&gt;2&lt;/sub&gt;SO&lt;sub&gt;4&lt;/sub&gt;" description="Sodium sulfate" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="96" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="MgSO&lt;sub&gt;4&lt;/sub&gt;" description="Magnesium sulfate" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="97" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Na&lt;sub&gt;2&lt;/sub&gt;SO&lt;sub&gt;4&lt;/sub&gt; 10H&lt;sub&gt;2&lt;/sub&gt;O" description="Sodium sulfate decahydrate" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="98" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="NaOH" description="Sodium hydroxide" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="115" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="AgNO&lt;sub&gt;3&lt;/sub&gt;" description="Silver nitrate" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="116" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Ag&lt;sub&gt;3&lt;/sub&gt;AsO&lt;sub&gt;4&lt;/sub&gt;" description="Silver arsenate" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="112" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Sucrose" description="Sucrose" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="117" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Cu" description="Copper" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="100" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Mg" description="Magnesium" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="101" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Zn" description="Zinc" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="102" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Pb" description="Lead" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="103" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Fe" description="Iron" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="108" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="Al" description="Aluminium" volume="0.0" vessel="SolidBottle">
+					<SPECIES_REF id="109" amount="1.0"/>
+				</SOLUTION>
+				<SOLUTION name="0.5M KHP" description="0.5 M potassium hydrogen phthalate" volume="0.1">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="93" amount="0.05"/>
+				</SOLUTION>
+				<SOLUTION name="Cl&lt;sub&gt;2&lt;/sub&gt; water" description="Chlorine water" volume="0.1">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="105" amount="0.0012"/>
+				</SOLUTION>
+				<SOLUTION name="Br&lt;sub&gt;2&lt;/sub&gt; water" description="Bromine water" volume="0.1">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="106" amount="0.00019"/>
+				</SOLUTION>
+				<SOLUTION name="I&lt;sub&gt;2&lt;/sub&gt; water" description="Iodine water" volume="0.1">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="107" amount="0.002"/>
+				</SOLUTION>
+				<SOLUTION name="Ethylene glycol" description="Ethylene glycol" volume="0.1">
+					<SPECIES_REF id="110" amount="1.786"/>
+				</SOLUTION>
+				<SOLUTION name="Ethanol" description="Ethanol" volume="0.1">
+					<SPECIES_REF id="99" amount="1.804"/>
+				</SOLUTION>
+				<SOLUTION name="0.10M Cu(NO&lt;sub&gt;3&lt;/sub&gt;)&lt;sub&gt;2&lt;/sub&gt;" description="0.1 M Copper(II) nitrate" volume="0.05">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="60" amount="0.0050"/>
+					<SPECIES_REF id="3" amount="0.010"/>
+				</SOLUTION>
+				<SOLUTION name="0.10M Mg(NO&lt;sub&gt;3&lt;/sub&gt;)&lt;sub&gt;2&lt;/sub&gt;" description="0.1 M Magnesium nitrate" volume="0.05">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="52" amount="0.005"/>
+					<SPECIES_REF id="3" amount="0.010"/>
+				</SOLUTION>
+				<SOLUTION name="0.10M Zn(NO&lt;sub&gt;3&lt;/sub&gt;)&lt;sub&gt;2&lt;/sub&gt;" description="0.1 M Zinc nitrate" volume="0.05">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="104" amount="0.005"/>
+					<SPECIES_REF id="3" amount="0.010"/>
+				</SOLUTION>
+				<SOLUTION name="0.10M Pb(NO&lt;sub&gt;3&lt;/sub&gt;)&lt;sub&gt;2&lt;/sub&gt;" description="0.1 M Lead(II) nitrate" volume="0.05">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="74" amount="0.005"/>
+					<SPECIES_REF id="3" amount="0.010"/>
+				</SOLUTION>
+				<SOLUTION name="0.20M AgNO&lt;sub&gt;3&lt;/sub&gt;" description="0.2 M Silver nitrate" volume="0.05">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="58" amount="0.010"/>
+					<SPECIES_REF id="3" amount="0.010"/>
+				</SOLUTION>
+				<SOLUTION name="0.1M NaBr" description="0.1M Sodium bromide" volume="0.05">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="8" amount="0.0050"/>
+					<SPECIES_REF id="5" amount="0.0050"/>
+				</SOLUTION>
+				<SOLUTION name="0.1M NaCl" description="0.1M Sodium chloride" volume="0.05">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="8" amount="0.0050"/>
+					<SPECIES_REF id="7" amount="0.0050"/>
+				</SOLUTION>
+				<SOLUTION name="0.1M NaI" description="0.1M Sodium iodide" volume="0.05">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="8" amount="0.0050"/>
+					<SPECIES_REF id="4" amount="0.0050"/>
+				</SOLUTION>
+				<SOLUTION name="1M CoCl&lt;sub&gt;2&lt;/sub&gt;" description="1 M Cobalt(II) chloride" volume="0.1">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="113" amount="0.1"/>
+					<SPECIES_REF id="7" amount="0.2"/>
+				</SOLUTION>
+				<SOLUTION name="0.01M Na&lt;sub&gt;3&lt;/sub&gt;AsO&lt;sub&gt;4&lt;/sub&gt;" description="0.01 M Sodium arsenate" volume="0.1">
+					<SPECIES_REF id="0"/>
+					<SPECIES_REF id="111" amount="0.001"/>
+					<SPECIES_REF id="8" amount="0.003"/>
+				</SOLUTION>
+</DIRECTORY>
 
 	</DIRECTORY>
 </FILESYSTEM>
