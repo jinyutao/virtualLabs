@@ -415,4 +415,26 @@
 		<SPECIES_REF id="1" coefficient="-2"/>
 	</REACTION>
 
+	<!-- Na2SO4(s) -> 2 Na+ + SO4^2- -->
+	<REACTION>
+		<SPECIES_REF id="96" coefficient="-1"/>
+		<SPECIES_REF id="8" coefficient="2"/>
+		<SPECIES_REF id="30" coefficient="1"/>
+	</REACTION>
+
+	<!-- MgSO4(s) -> Mg2+ + SO4^2- -->
+	<REACTION>
+		<SPECIES_REF id="97" coefficient="-1"/>
+		<SPECIES_REF id="52" coefficient="1"/>
+		<SPECIES_REF id="30" coefficient="1"/>
+	</REACTION>
+
+	<!-- Na2SO4·10H2O(s) -> 2 Na+ + SO4^2- + 10 H2O -->
+	<REACTION>
+		<SPECIES_REF id="98" coefficient="-1"/>
+		<SPECIES_REF id="8" coefficient="2"/>
+		<SPECIES_REF id="30" coefficient="1"/>
+		<SPECIES_REF id="0" coefficient="10"/>
+	</REACTION>
+
 </REACTIONS>

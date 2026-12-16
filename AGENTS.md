@@ -60,7 +60,7 @@ cd /d "D:\Virtual Labs\vlab2.1.0"
 ```
 Default_zh.xml
  ├─ default/species.xml      119 个物种，id 0–118（0–59 原版；60=Cu²⁺ 自制；61–117 从作业包并入；118=H₂(g)）
- ├─ default/reactions.xml    66 条（原 28 条 + 并入 35 + H₂ 3 条）
+ ├─ default/reactions.xml    69 条（原 28 条 + 并入 35 + H₂ 3 条 + 硫酸盐溶解补 3 条）
  ├─ default/spectra.xml      原版 + 合并（本次没新增光谱）
  ├─ default/filesystem.xml   英文货架
  └─ default_zh/filesystem.xml 中文货架
@@ -143,6 +143,7 @@ Default_zh.xml
 - 从其他包并入的物种**只用第一个定义它的包的数值**，与基础库重名的一律沿用基础库；说明见第 8 节。
 - 并入时跳过了题目代号/虚构物质（`Unknown_*`、`Compound*`、`Dye*`、`Metal 1-3`、单字母、`DNA*`、`ATP/ADP/Enzyme`、`HProtein`、`Solar*` 等）、各语种指示剂同义词、`SO4⁻` 写法、`N₂H₄/N₂H₅⁺`、未知酸候选、缺热力学数据的葡萄糖/正己烷。
 - `thermochemistry/heatrxn` 的 `reactions.xml` 注释非法导致解析失败，只取了 NaOH 物种；NaOH 溶解反应是手工补的。
+- `molarity/molarsoln` 里的硫酸根写成 `SO4⁻`（电荷只写 `-`），合并时按黑名单跳过，导致 Na₂SO₄ / MgSO₄ / Na₂SO₄·10H₂O 的溶解反应缺失、固体倒进水里不溶；已手工补了 3 条溶解反应。以后新并入的试卷注意用 `default` 的 `SO₄²⁻`(id 30) 写法，别再用 `SO4⁻`。
 - 氯水/溴水/碘水是**溶液**，仍在「其他试剂」，没放进「单质」。
 - 截图目录 `截图/` 可能不存在（曾丢失），`VLab-中文说明.md` 中引用的图会断链。
 

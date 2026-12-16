@@ -316,3 +316,11 @@ java -jar vlab.jar -l zh -p assignments/mylab/lab_zh.xml
 - 从「其他试剂」移出：**24 种盐类固体** → 盐-固体（连同原有的 NaCl，共 **25**）；**12 种盐溶液** → 盐-溶液（含 0.1M CuSO₄ 示例、0.5M KHP，以及 Cu/Mg/Zn/Pb/Ag 的硝酸盐、NaBr/NaCl/NaI、CoCl₂、Na₃AsO₄ 溶液）。
 - 「其他试剂」剩 **8 瓶**：Al(OH)₃、NaOH、蔗糖、氯水、溴水、碘水、乙二醇、乙醇（氢氧化物、有机物、单质溶液不算盐）。
 - 两个语言的 `filesystem.xml` 已同步；物种/反应未改动。
+
+**修复：MgSO₄（以及 Na₂SO₄、Na₂SO₄·10H₂O）固体不溶于水**
+
+- 原因：`molarity\molarsoln` 这个源包里硫酸根写成 `SO<sub>4</sub><sup>-</sup>`（电荷只写了一个 `-`，和基础库的 `SO₄²⁻` 不同名），合并时按"写法重复"跳过了；于是引用它的三条溶解反应都没被导进来。
+- 已手工补上 `default\reactions.xml` 三条：
+  `Na₂SO₄(s) → 2Na⁺ + SO₄²⁻`、`MgSO₄(s) → Mg²⁺ + SO₄²⁻`、`Na₂SO₄·10H₂O(s) → 2Na⁺ + SO₄²⁻ + 10H₂O`
+  （现在反应共 69 条，无未解析引用）。
+- 自检时发现：所有盐类固体瓶都已有溶解反应，除了「单质 / Al」（数据本身有问题，见前）和「其他试剂 / 蔗糖」（非电解质，VLab 不会自己"溶"）。
