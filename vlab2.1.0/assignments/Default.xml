@@ -61,7 +61,7 @@
 			  in atms. -->
 		<VIEWER name="Thermometer"
 			driver="irydium.vlab.viewer.Thermometer"
-            showsolidtemp="false" />
+            showsolidtemp="true" />
 		<VIEWER name="PH Meter"
 			driver="irydium.vlab.viewer.PhViewer"
 			phEnabled="true"/>
